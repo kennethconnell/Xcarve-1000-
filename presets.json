@@ -1,0 +1,67 @@
+{
+  "materials": {
+    "Birch Plywood": {
+      "thickness_mm": 12.7,
+      "bits": {
+        "1/8\" Upcut Endmill (3.175mm)": {
+          "diameter_mm": 3.175,
+          "feed_mm_min": 1500,
+          "plunge_mm_min": 500,
+          "stepdown_mm": 1.6,
+          "spindle_rpm": 16000
+        },
+        "1/4\" Upcut Endmill (6.35mm)": {
+          "diameter_mm": 6.35,
+          "feed_mm_min": 2000,
+          "plunge_mm_min": 750,
+          "stepdown_mm": 3.0,
+          "spindle_rpm": 16000
+        }
+      }
+    },
+    "MDF": {
+      "thickness_mm": 19.05,
+      "bits": {
+        "1/8\" Straight Flute (3.175mm)": {
+          "diameter_mm": 3.175,
+          "feed_mm_min": 1800,
+          "plunge_mm_min": 600,
+          "stepdown_mm": 2.0,
+          "spindle_rpm": 16000
+        },
+        "1/4\" Upcut Endmill (6.35mm)": {
+          "diameter_mm": 6.35,
+          "feed_mm_min": 2500,
+          "plunge_mm_min": 800,
+          "stepdown_mm": 3.5,
+          "spindle_rpm": 16000
+        }
+      }
+    },
+    "Cast Acrylic": {
+      "thickness_mm": 6.35,
+      "bits": {
+        "1/8\" Single-Flute O-Flute (3.175mm)": {
+          "diameter_mm": 3.175,
+          "feed_mm_min": 1200,
+          "plunge_mm_min": 400,
+          "stepdown_mm": 1.0,
+          "spindle_rpm": 14000
+        }
+      }
+    },
+    "6061 Aluminum": {
+      "thickness_mm": 3.175,
+      "bits": {
+        "1/8\" Single-Flute Carbide (3.175mm)": {
+          "diameter_mm": 3.175,
+          "feed_mm_min": 500,
+          "plunge_mm_min": 150,
+          "stepdown_mm": 0.25,
+          "spindle_rpm": 12000
+        }
+      }
+    }
+  }
+}
+
